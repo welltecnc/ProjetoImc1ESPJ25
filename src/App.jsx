@@ -53,6 +53,7 @@ function App() {
       </div>
         <button onClick={calcularImc}>Calcular</button>
     </form>
+    
     </div>
 
     {mostrarResultado &&(
