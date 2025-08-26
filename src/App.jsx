@@ -56,9 +56,16 @@ function App() {
     
     </div>
 
+
     {mostrarResultado &&(
       <Resultado resultado={resultado}/>
     )}
+
+
+    <footer>
+        <h5>Desenvolvido por:Wellington Cidade- v.1.0</h5>
+        <p>&copy;2025- todos os direitos reservados</p>
+    </footer>
      </div>
   )
 }
