@@ -31,7 +31,7 @@ function App() {
           <Header/>
     <form>
       <div>
-        <label htmlFor="altura">Altura<span>(exemplo:1.8)</span></label>
+        <label htmlFor="altura">Altura<span>(exemplo:1.80)</span></label>
         <input id="altura" type="number" placeholder="Digite sua Altura" 
         onBlur={({target})=>parseInt(setAltura(target.value))} />
       </div>
